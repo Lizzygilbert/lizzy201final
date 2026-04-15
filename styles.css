@@ -1,0 +1,176 @@
+:root {
+  --midnight: #0f2447;
+  --royal: #1f4a87;
+  --sky: #e9f2ff;
+  --gold: #ffd24d;
+  --ink: #112033;
+  --card: #ffffff;
+}
+
+body {
+  background: linear-gradient(180deg, #eef5ff 0%, #ddeaff 100%);
+  color: var(--ink);
+  font-family: "Manrope", "Segoe UI", sans-serif;
+}
+
+h1,
+h2,
+h3,
+.navbar-brand,
+.hero-kicker {
+  font-family: "Libre Baskerville", "Georgia", serif;
+}
+
+.disney-nav {
+  background-color: #0b1d3a;
+}
+
+.disney-nav .nav-link,
+.disney-nav .navbar-brand {
+  color: #ffffff;
+}
+
+.disney-nav .nav-link:hover,
+.disney-nav .nav-link:focus {
+  color: var(--gold);
+}
+
+.hero-section {
+  min-height: 62vh;
+  background: radial-gradient(circle at 15% 20%, #305fa5 0%, #173864 44%, #0f2447 100%);
+}
+
+.hero-kicker {
+  color: #ffe8a3;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+}
+
+.btn-magic {
+  background-color: var(--gold);
+  color: #1e1e1e;
+  border: 2px solid #ffcf3b;
+  font-weight: 800;
+}
+
+.btn-magic:hover,
+.btn-magic:focus {
+  background-color: #ffbf00;
+  color: #1e1e1e;
+}
+
+.magic-card {
+  border-radius: 16px;
+  box-shadow: 0 12px 24px rgba(18, 42, 77, 0.14);
+  background: var(--card);
+}
+
+.quick-links {
+  background: #ffffff;
+  border: 2px solid #c6dbff;
+  border-radius: 16px;
+  box-shadow: 0 12px 24px rgba(17, 44, 80, 0.12);
+}
+
+.quick-links a {
+  color: #11428c;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.quick-links a:hover,
+.quick-links a:focus {
+  text-decoration: underline;
+}
+
+.resume-card {
+  background: #ffffff;
+  border-radius: 18px;
+  border: 2px solid #c6dbff;
+  box-shadow: 0 16px 30px rgba(18, 42, 77, 0.14);
+}
+
+.resume-advanced {
+  border-color: #b9d3ff;
+}
+
+.resume-hero {
+  color: #ffffff;
+  background: linear-gradient(135deg, #214f95 0%, #153868 55%, #0c2347 100%);
+}
+
+.resume-eyebrow {
+  display: inline-block;
+  background: #ffe8a4;
+  color: #1f2f47;
+  font-weight: 800;
+  border-radius: 999px;
+  padding: 0.22rem 0.68rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+}
+
+.resume-section-title {
+  color: #0f2e5c;
+  font-size: 1.5rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border-bottom: 2px solid #c5daf9;
+  padding-bottom: 0.3rem;
+  margin-bottom: 1rem;
+}
+
+.resume-entry {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  background: #f4f8ff;
+  border: 1px solid #d0e1ff;
+  border-left: 5px solid #2b66b6;
+  border-radius: 12px;
+  padding: 0.9rem 1rem;
+}
+
+.resume-entry-main {
+  min-width: 250px;
+}
+
+.resume-date {
+  color: #12396f;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.resume-role {
+  background: #f2f7ff;
+  border-left: 5px solid #2d65b5;
+  border-radius: 10px;
+  padding: 0.5rem 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.site-footer {
+  background-color: #0b1d3a;
+  color: #ffffff;
+}
+
+.site-footer a {
+  color: #ffe28b;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.site-footer a:hover,
+.site-footer a:focus {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+@media (max-width: 767px) {
+  .resume-date {
+    white-space: normal;
+  }
+}
